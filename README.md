@@ -1,3 +1,70 @@
+# Student Tracker App
+
+A web application to help students manage their coursework, assignments, and grades efficiently.
+
+## Project Team
+
+**Team Name:** Code Trackers
+
+**Team Members:**
+- Noah Manaigre
+- Muniru Adam
+- Kaeden Barta
+
+## Project Description
+
+The Student Tracker App is designed to help students organize their academic life by providing tools to track courses, assignments, and grades in one centralized platform. Students can add courses, create assignments with due dates, record grades, and monitor their overall academic performance.
+
+## User Stories
+
+1. As a student, I want to add my courses with their details (name, code, credits), so that I can keep track of all my enrolled classes in one place.
+
+2. As a student, I want to add assignments for each course with due dates, so that I can manage my workload and never miss a deadline.
+
+3. As a student, I want to record and view my grades for each assignment, so that I can monitor my academic performance throughout the semester.
+
+4. As a student, I want to see my overall GPA calculated automatically, so that I can understand my cumulative academic standing.
+
+5. As a student, I want to view upcoming assignments sorted by due date, so that I can prioritize my work effectively.
+
+## Tech Stack
+
+- **Frontend:** React with TypeScript
+- **Build Tool:** Vite
+- **Styling:** CSS
+
+## Getting Started
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm
+
+### Installation
+
+1. Clone the repository
+```bash
+git clone https://github.com/madam31-rrc/Sprint_Try.git
+cd Sprint_T
+```
+
+2. Install dependencies
+```bash
+npm install
+```
+
+3. Run the development server
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to `http://localhost:5173/`
+
+## Development
+
+This project is being developed as part of a sprint-based workflow with systematic task completion and Git workflow practices.
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
